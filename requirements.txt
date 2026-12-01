@@ -1,7 +1,7 @@
-opencv-python>=5.0.0.93
+opencv-python>=5.1.0.95
 scikit-image>=0.25.2
 Pillow
 matplotlib
 numpy>=2.2.6
 tifffile
-aimio-py>=0.4.1
+aimio-py>=0.4.3
